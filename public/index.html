@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>TailScout</title>
+<style>body{font-family:system-ui;max-width:760px;margin:40px auto;padding:0 16px;background:#0b1020;color:#e8ecf8}
+input{width:70%;padding:10px;border-radius:8px;border:1px solid #334}button{padding:10px 18px;border-radius:8px;background:#14f195;border:0;font-weight:700}
+pre{background:#121a33;padding:16px;border-radius:12px;white-space:pre-wrap;word-break:break-all}.flag{margin:6px 0}</style>
+<h1>🦎 TailScout</h1><p>Due-diligence agent for long-tail Solana tokens — CoinGecko × Solana RPC.</p>
+<input id="m" placeholder="Solana mint address" value="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">
+<button onclick="go()">Scout</button><div id="out"></div>
+<script>
+async function go(){out.innerHTML="<p>Scouting…</p>";
+ const r=await fetch("/api/scout?mint="+encodeURIComponent(m.value.trim()));const d=await r.json();
+ out.innerHTML=`<h2>${d.coingecko?d.coingecko.name+" ("+d.coingecko.symbol+")":d.mint} — ${d.score}/100 ${d.verdict}</h2>`+
+ d.flags.map(f=>`<div class="flag">[${f.sev}] ${f.msg}</div>`).join("")+
+ `<pre>${JSON.stringify(d,null,2)}</pre>`;}
+</script>
