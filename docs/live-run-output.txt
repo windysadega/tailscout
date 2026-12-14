@@ -1,0 +1,17 @@
+TailScout memo — DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+score 100/100 · LOW RISK signals · 2026-12-14T04:11:29.911Z
+CoinGecko: Bonk (BONK) $0.0000019 mcap $167,171,748 vol24h $11,426,141
+Solana: decimals 5 mintAuth revoked freezeAuth revoked
+  [ok] Mint authority revoked
+  [ok] Freeze authority revoked
+  [info] Holder concentration unavailable from this RPC (method blocked/rate-limited) — set SOLANA_RPC_URL to your own endpoint
+Sources: Solana RPC https://solana-rpc.publicnode.com getAccountInfo | Solana RPC getTokenLargestAccounts | CoinGecko GET /coins/solana/contract/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 -> HTTP 200 | CoinGecko Onchain pools skipped: no COINGECKO_API_KEY set (endpoint returns 401 keyless)
+
+TailScout memo — EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+score 55/100 · CAUTION · 2026-12-14T04:11:35.557Z
+CoinGecko: USDC (USDC) $0.999648 mcap $69,670,583,515 vol24h $6,128,419,404
+Solana: decimals 6 mintAuth BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG freezeAuth 7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar
+  [high] Mint authority still active (BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG) — supply can be inflated
+  [high] Freeze authority still active (7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar) — holders can be frozen
+  [info] Holder concentration unavailable from this RPC (method blocked/rate-limited) — set SOLANA_RPC_URL to your own endpoint
+Sources: Solana RPC https://solana-rpc.publicnode.com getAccountInfo | Solana RPC getTokenLargestAccounts | CoinGecko GET /coins/solana/contract/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v -> HTTP 200 | CoinGecko Onchain pools skipped: no COINGECKO_API_KEY set (endpoint returns 401 keyless)
